@@ -1143,11 +1143,10 @@ Keep the stop firm. Ask each group one question: what did your check change?
 <div class="rows">
 <div><b>Your review list</b><span>how many of your 30 households were really wrong</span></div>
 <div><b>Your audit</b><span>did you name the two interviewers who made up interviews?</span></div>
-<div><b>Your answer</b><span>how close it came to the truth for the whole population</span></div>
 </div>
 
 Note:
-We run the scorer on every group's files and show its table here. Read the misses as kindly as the hits: an error nobody found is what the next batch's checks are for.
+We run the scorer on every group's two files and project its table in the terminal, after this slide. Read the misses as kindly as the hits: an error nobody found is what the next batch's checks are for.
 
 ---
 
